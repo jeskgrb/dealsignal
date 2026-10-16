@@ -1,0 +1,25 @@
+name: Verify standalone application
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  application:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: 'requirements*.txt'
+      - name: Install dependencies
+        run: python -m pip install -r requirements-full.txt
+      - name: Check dependency compatibility
+        run: python -m pip check
+      - name: Test dashboard, exports and API without external services
+        run: python -m unittest discover -s tests -v

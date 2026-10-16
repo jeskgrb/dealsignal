@@ -1,0 +1,16 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+.env
+.env.*
+.streamlit/secrets.toml
+.cache
+logs
+.DS_Store
+tests
+docs
+process-log
+experiments
+data/features.parquet
