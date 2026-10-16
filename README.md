@@ -1,5 +1,7 @@
 # DealSignal
 
+**Aplicação online:** https://dealsignal-jessica.streamlit.app
+
 Aplicação de Jéssica Castro para priorizar oportunidades comerciais por probabilidade
 de fechamento, receita esperada e sinais de fricção. Este repositório é independente
 do desafio onde o projeto foi criado.
